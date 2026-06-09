@@ -1,3 +1,59 @@
 <resources>
     <string name="app_name">CreditAppDemo</string>
+
+    <string name="header_subtitle">STUDI KASUS INDUSTRI KEUANGAN</string>
+    <string name="header_title">Pengajuan kredit digital</string>
+    <string name="header_flow">Formulir → Verifikasi dokumen → scoring otomatis</string>
+
+    <string name="title_verification">Verifikasi dokumen</string>
+    <string name="desc_verification">Demo tombol \'Periksa\' mensimulasikan proses OCR &amp; keaslian dokumen.</string>
+    <string name="doc_ktp">KTP elektronik / identitas</string>
+    <string name="status_verified">Terverifikasi</string>
+    <string name="doc_salary">Slip gaji 3 bulan terakhir</string>
+    <string name="status_waiting">Menunggu</string>
+    <string name="btn_check">Periksa</string>
+    <string name="doc_npwp">NPWP</string>
+    <string name="footer_note">Verifikasi semua dokumen untuk melanjutkan.</string>
+    <string name="btn_next_step">Lanjut ke scoring otomatis</string>
+    <string name="btn_back">Kembali ke formulir</string>
+
+    <string name="desc_icon_ktp">Ikon KTP Terverifikasi</string>
+    <string name="desc_icon_salary">Ikon Slip Gaji</string>
+    <string name="desc_icon_npwp">Ikon NPWP</string>
+
+    <string name="title_scoring">Menghitung skor kredit…</string>
+    <string name="desc_scoring">Memadukan riwayat pembayaran, penghasilan, dan rasio utang.</string>
+
+    <string name="title_result">Hasil Analisis Kredit</string>
+    <string name="score_label">Skor Kredit Anda</string>
+    <string name="score_value">750</string>
+    <string name="score_max">/ 850</string>
+    <string name="status_approved">PENGAJUAN DISETUJUI</string>
+    <string name="desc_result">Berdasarkan analisis data identitas, penghasilan, dan riwayat kredit, Anda memiliki profil risiko yang sangat rendah.</string>
+    <string name="limit_label">Plafon Kredit Maksimal</string>
+    <string name="limit_value">Rp 50.000.000</string>
+    <string name="btn_finish">Selesaikan Pengajuan</string>
+
+    <string name="title_slik">Hasil simulasi SLIK OJK (demo)</string>
+    <string name="trace_id">Trace ID: uat-1778044747292-abc1234</string>
+    <string name="kol_status">Kol 1</string>
+    <string name="kol_desc">Lancar</string>
+    <string name="internal_risk">Indeks risiko internal: 93 / 100</string>
+
+    <string name="label_payment_history">Riwayat pembayaran</string>
+    <string name="value_payment_history">82 / 100</string>
+    <string name="label_profile_income">Profil penghasilan</string>
+    <string name="value_profile_income">100 / 100</string>
+    <string name="label_dti">Rasio utang (DTI)</string>
+    <string name="value_dti">100 / 100</string>
+    <string name="dti_sub">1.0% cicilan terhadap penghasilan</string>
+
+    <string name="rec_title">Rekomendasi sistem</string>
+    <string name="rec_desc">Sangat baik: profil pembayaran lancar, layak diprioritaskan.</string>
+    <string name="rec_note">Catatan: ini simulasi edukasi dan bukan data resmi SLIK OJK.</string>
+    <string name="rec_source">Sumber: mock | Trace ID:\nmock-1777539300802-hso4vn</string>
+
+    <string name="legend_title">Legend Posisi Scoring Nasabah</string>
+    <string name="legend_desc">Posisi Anda saat ini: Kol 1 — Lancar</string>
+
 </resources>

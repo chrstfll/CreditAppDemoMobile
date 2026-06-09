@@ -31,7 +31,7 @@ class Step1Fragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
         
         binding.btnNext.setOnClickListener {
-            viewModel.updateStep1(binding.etName.text.toString())
+            viewModel.updateStep1(binding.fullName.text.toString())
             findNavController().navigate(R.id.action_step1_to_step2)
         }
     }
